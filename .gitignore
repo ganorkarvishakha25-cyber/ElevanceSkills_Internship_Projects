@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+Attendance_System/attendance.csv
+Attendance_System/students.csv
+.streamlit/secrets.toml
+
+.vscode/
