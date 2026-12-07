@@ -1,34 +1,56 @@
-PortAudio binaries
-==================
+# ElevanceSkills Internship Project
 
-This repository provides pre-compiled dynamic libraries for
-[PortAudio](http://www.portaudio.com/).
+## Main Project: Emotion Detector
 
-DLLs for Windows (32-bit and 64-bit)
-------------------------------------
+**Internship Company:** ElevanceSkills  
+**Project:** Real-Time Application for Emotional Detector
 
-There are two sets of DLL files,
-one including the default host APIs,
-namely MME, DirectSound, WDM/KS and WASAPI,
-and another one (`*-asio.dll`) where ASIO is enabled as well.
-For more information about the ASIO SDK see
-http://www.steinberg.net/en/company/developers.html.
+## Project Overview
+This project uses computer vision and machine learning to detect faces and estimate facial expressions from uploaded images and webcam captures.
 
-dylib for macOS (64-bit, "universal")
-----------------------------------------
+## Technologies Used
+- Python
+- Streamlit
+- OpenCV
+- NumPy
+- ONNX Runtime
+- Matplotlib
 
-The file `libportaudio.dylib` is compatible both
-with Intel (`x86_64`) and with Apple Silicon (`arm64`) CPUs.
+## Features
+- Upload an image
+- Capture an image using webcam
+- Detect faces
+- Predict facial expression categories
+- Display prediction scores
+- Show emotion analysis graph
 
-Details
--------
+## Emotion Categories
+- Neutral
+- Happy
+- Surprise
+- Sad
+- Angry
+- Disgust
+- Fear
+- Contempt
 
-All files were auto-created with Github Actions.
-For all the details, see [the config file](.github/workflows/build-libs.yml).
+## How to Run
+From the main project folder, run:
 
-Copyright
----------
+```bash
+streamlit run Emotion_Detection/main.py 
+```
 
-* PortAudio by Ross Bencina and Phil Burk, MIT License.
+## Additional Applications
+- Animal Detection
+- Attendance System
+- Car Colour Detection
+- Drowsiness Detection
+- Nationality Detection
+- Sign Language Detection
 
-* Steinberg Audio Stream I/O API by Steinberg Media Technologies GmbH.
+## Limitations
+The application estimates facial expressions and cannot determine a person's actual emotional state. It uses a pretrained model.
+
+## GitHub Repository
+https://github.com/ganorkarvishakha25-cyber/ElevanceSkills_Internship_Projects
