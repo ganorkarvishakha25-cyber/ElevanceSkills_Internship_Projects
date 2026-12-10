@@ -67,13 +67,13 @@ def detect_emotion(image):
         resized = cv2.resize(face, (64, 64))
 
         blob = cv2.dnn.blobFromImage(
-            resized,
-            scalefactor=1.0 / 255.0,
-            size=(64, 64),
-            mean=(0, 0, 0),
-            swapRB=False,
-            crop=False
-        )
+                  resized,
+                  scalefactor=1.0 / 255.0,
+                  size=(64, 64),
+                  mean=(0, 0, 0),
+                  swapRB=False,
+                  crop=False
+              )
 
         emotion_model.setInput(blob)
         predictions = emotion_model.forward().flatten()
